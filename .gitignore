@@ -1,2 +1,4 @@
 # Repository containing the books.
 /books
+# Pycache folder exception.
+/__pycache__
